@@ -5,7 +5,7 @@ def snake_water_gun():
     print("Rules: Snake vs Water -> Snake wins | Water vs Gun -> Water wins | Gun vs Snake -> Gun wins\n")
 
     choices = ['snake', 'water', 'gun']
-    user_choice = input("Enter your choice (snake/water/gun): ").lower()
+    userChoice = input("Enter your choice (snake/water/gun): ").lower()
 
     if user_choice not in choices:
         print("Invalid choice! Please select from snake, water, or gun.")
